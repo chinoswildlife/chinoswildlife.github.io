@@ -48,3 +48,28 @@
 .pledge-preview strong{color:#245742}
 @media(max-width:650px){.play-layout,.match-grid,.pledge-panel{grid-template-columns:1fr}.play-card{min-height:270px}.study-draw-board{aspect-ratio:1.27}.match-choice{min-height:58px;padding:10px}.match-choice img{width:36px;height:36px;margin-right:4px}}
 @media(prefers-reduced-motion:reduce){.match-choice.mistake{animation:none}}
+
+/* v3 — шүүлтүүр, шинэ амьтад, комиксын булан */
+.zone-filter{display:flex;flex-wrap:wrap;gap:9px;margin:-14px 0 26px}
+.zone-chip{border:1px solid #cfdccd;background:#fff;color:#21473b;border-radius:100px;padding:9px 15px;font-weight:800;font-size:13px;transition:background .2s,transform .2s}
+.zone-chip small{display:inline-block;min-width:22px;margin-left:4px;padding:1px 7px;border-radius:20px;background:#eef3e6;color:#58715f;font-size:11px}
+.zone-chip:hover{transform:translateY(-1px);background:#f4f8ec}
+.zone-chip.on{background:#1c4b3f;color:#fff;border-color:#1c4b3f}
+.zone-chip.on small{background:#ffffff26;color:#e6f3c6}
+.zone-badge,.new-badge{position:absolute;z-index:2;top:12px;font-size:11px;font-weight:850;letter-spacing:.04em;border-radius:30px;padding:5px 11px}
+.zone-badge{left:12px;background:#fffdf5e6;color:#3d5f50;backdrop-filter:blur(4px)}
+.new-badge{right:12px;background:#e99a59;color:#2c2318;box-shadow:0 3px 0 #b97441}
+.soon-pill{display:inline-flex;align-items:center;border:1px dashed #b6c7b4;border-radius:14px;padding:12px 16px;font-size:13px;font-weight:800;color:#5d7466;background:#fff}
+.detail-actions .btn{margin-top:0}
+.comic-feature{background:#e8ede0;padding:72px 0}
+.comic-feature-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}
+.comic-feature h2{font-size:clamp(29px,4.6vw,52px);line-height:1.12;letter-spacing:-.06em;margin:13px 0}
+.comic-feature p{color:#537366;max-width:520px;line-height:1.9}
+.comic-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.comic-actions .btn{margin-top:0}
+.comic-pdf{background:#fff;color:#1c4b3f;border:1px solid #bdd0bf;box-shadow:0 4px 0 #cbd9c6}
+.comic-peek{position:relative;display:block;border-radius:22px;overflow:hidden;background:#fff;border:8px solid #fff;box-shadow:0 10px 0 #cadbc5,0 26px 50px #1d3b3020;transform:rotate(1.5deg);transition:transform .3s}
+.comic-peek:hover{transform:rotate(0) translateY(-4px)}
+.comic-peek img{width:100%;height:auto;aspect-ratio:640/540;object-fit:contain}
+.comic-peek span{position:absolute;right:14px;bottom:14px;background:#1c4b3f;color:#fff;border-radius:30px;padding:6px 12px;font-size:12px;font-weight:850}
+@media(max-width:760px){.comic-feature-grid{grid-template-columns:1fr}.comic-peek{transform:none}.zone-filter{margin-top:0;flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}.zone-chip{flex:0 0 auto}}

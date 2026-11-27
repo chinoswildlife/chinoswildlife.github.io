@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Халиун буга — хөөрхөн зурагт дүрслэл">
+<defs>
+<linearGradient id="sky" x1="0" x2=".7" y1="0" y2="1"><stop stop-color="#d4e9e0"/><stop offset="1" stop-color="#f6efd8"/></linearGradient>
+<linearGradient id="fur" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#a5603d"/><stop offset=".65" stop-color="#c27b4f"/><stop offset="1" stop-color="#e9c49c"/></linearGradient>
+</defs>
+<rect width="640" height="480" fill="url(#sky)"/>
+<circle cx="560" cy="80" r="44" fill="#fff9d9" opacity=".7"/>
+<g fill="#8db58c" opacity=".7"><path d="M30 330 L70 190 L110 330Z M90 330 L126 214 L162 330Z M520 330 L560 196 L600 330Z M580 330 L612 222 L644 330Z"/></g>
+<g fill="#6f9b70" opacity=".55"><path d="M10 340 L44 240 L78 340Z M560 340 L590 250 L620 340Z"/></g>
+<path d="M0 340 Q150 300 310 334 Q470 300 640 326 V480 H0Z" fill="#b5cd94"/>
+<path d="M0 390 Q160 362 320 392 Q480 364 640 382 V480 H0Z" fill="#a2bd80"/>
+<g stroke="#5c4a3f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M196 300 L190 424 Q202 432 214 424 L222 304Z M246 306 L246 430 Q258 438 270 430 L272 306Z M346 306 L352 430 Q364 438 376 430 L374 304Z M384 296 L398 422 Q410 430 422 422 L410 290Z" fill="#9b5737"/>
+<ellipse cx="290" cy="266" rx="140" ry="70" fill="url(#fur)"/>
+<path d="M156 238 Q136 238 136 256 Q152 262 162 252Z" fill="#e9c49c"/>
+<ellipse cx="168" cy="262" rx="20" ry="30" fill="#f1dcbf" stroke="none"/>
+<path d="M382 230 Q404 180 412 140 L460 146 Q466 196 430 270Z" fill="#7d4a33"/>
+<path d="M410 140 Q414 112 446 108 Q472 112 500 148 Q514 168 496 178 L454 172 Q430 166 418 156Z" fill="#b06a43"/>
+<path d="M500 150 Q514 160 502 176" fill="none"/>
+<path d="M418 128 L388 112 Q392 132 416 144Z" fill="#b06a43"/>
+<path d="M452 112 L474 92 Q480 112 462 124Z" fill="#b06a43"/>
+</g>
+<g fill="none" stroke="#5c4a3f" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path d="M430 108 Q414 62 376 34"/><path d="M422 86 Q394 78 378 86"/><path d="M412 66 Q396 54 392 40"/><path d="M450 106 Q462 64 498 40"/><path d="M458 82 Q482 78 496 86"/><path d="M470 62 Q486 48 490 34"/></g>
+<g fill="none" stroke="#eedcb8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M430 108 Q414 62 376 34"/><path d="M422 86 Q394 78 378 86"/><path d="M412 66 Q396 54 392 40"/><path d="M450 106 Q462 64 498 40"/><path d="M458 82 Q482 78 496 86"/><path d="M470 62 Q486 48 490 34"/></g>
+<g transform="translate(454 140) scale(1)"><ellipse rx="13" ry="17" fill="#fffdf8"/><ellipse cx="3" cy="1" rx="8" ry="11" fill="#3e322a"/><circle cx="6" cy="-4" r="4" fill="white"/><circle cx="0" cy="5" r="2" fill="white"/></g>
+<ellipse cx="474" cy="164" rx="12" ry="7" fill="#eb9b8a" opacity=".45"/>
+<ellipse cx="503" cy="164" rx="7" ry="6" fill="#3e2e26"/>
+<path d="M470 176 Q484 184 496 176" fill="none" stroke="#5c4a3f" stroke-width="4" stroke-linecap="round"/>
+<path d="M200 236 Q260 214 330 222" fill="none" stroke="#e9c49c" stroke-width="10" stroke-linecap="round" opacity=".45"/>
+<g fill="#fff8da"><circle cx="93" cy="418" r="6"/><circle cx="105" cy="418" r="6"/><circle cx="99" cy="408" r="6"/><circle cx="99" cy="426" r="6"/><circle cx="99" cy="417" r="5" fill="#f3ba59"/></g>
+</svg>

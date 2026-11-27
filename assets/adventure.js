@@ -6,11 +6,12 @@ const cute=id=>"assets/cute-"+id+".svg";
 document.querySelectorAll(".hero-postcard img").forEach((im,i)=>{im.src=cute(["irves","bokhon","mazalai"][i]);});
 const animalGrid=document.getElementById("animalGrid");
 function updatePictures(){
- animalGrid.querySelectorAll(".animal-card").forEach((card,i)=>{
+ animalGrid.querySelectorAll(".animal-card").forEach(card=>{
   const im=card.querySelector(".animal-image img");
-  const a=animals[i];if(a&&im){im.src=cute(a.id);im.alt=a.name+" — хүүхдэд зориулсан зурагт дүрслэл";}
+  const a=animals.find(x=>x.id===card.dataset.id);if(a&&im){im.src=cute(a.id);im.alt=a.name+", хүүхдэд зориулсан зурагт дүрслэл";}
  });
 }
+window.chinosPictures=updatePictures;
 updatePictures();
 animalGrid.addEventListener("click",e=>{
  const b=e.target.closest("[data-animal]");if(!b)return;
@@ -23,8 +24,12 @@ const animalChoices=[
  ["mazalai","Баянбүрдийн усыг бохирдуулахгүй"],
  ["havtgai","Гэрийн тэмээтэй андуурахгүй"],
  ["takhi","Зэрлэг адууг хооллохгүй, унахгүй"],
- ["hulan","Ус руу хүрэх хөдөлгөөний замыг хамгаална"]
+ ["hulan","Ус руу хүрэх хөдөлгөөний замыг хамгаална"],
+ ["tul","Барьсан загасаа усанд нь буцааж тавина"],
+ ["argali","Ууланд холоос, чимээгүй ажиглана"],
+ ["buga","Ойд гал түлэхгүй, эвэр худалдаж авахгүй"]
 ];
+const TOTAL=animalChoices.length;
 const matchBody=document.getElementById("matchBody"),matchStatus=document.getElementById("matchStatus");
 let left=null,right=null,matched=new Set(),busy=false;
 const mix=a=>a.slice().sort(()=>Math.random()-.5);
@@ -37,7 +42,7 @@ function drawMatch(){
  }).join("");
  document.getElementById("matchActions").innerHTML=shuffled.map(([id,txt])=>
  '<button class="match-choice" data-right="'+id+'">'+txt+'</button>').join("");
- matchStatus.textContent="Хоорондоо тохирох амьтан, үйлдлийг сонгоорой. 0 / 6";
+ matchStatus.textContent="Хоорондоо тохирох амьтан, үйлдлийг сонгоорой. 0 / "+TOTAL;
 }
 function tryMatch(){
  if(!left||!right||busy)return;
@@ -45,7 +50,7 @@ function tryMatch(){
  busy=true;
  if(left===right){
   matched.add(left);[l,r].forEach(b=>{b.classList.add("correct");b.classList.remove("selected");b.disabled=true;});
-  matchStatus.textContent=matched.size===6?"🎉 Бүх хосыг зөв оллоо! Байгалийн сайн найз байна!":"✅ Зөв! "+matched.size+" / 6";
+  matchStatus.textContent=matched.size===TOTAL?"🎉 Бүх хосыг зөв оллоо! Байгалийн сайн найз байна!":"✅ Зөв! "+matched.size+" / "+TOTAL;
   left=right=null;busy=false;
  }else{
   l.classList.add("mistake");r.classList.add("mistake");
@@ -92,8 +97,9 @@ document.getElementById("saveHabitat").onclick=()=>{const a=document.createEleme
 document.getElementById("pledgeForm").addEventListener("submit",e=>{
  e.preventDefault();
  const a=document.getElementById("pledgeAnimal"),act=document.getElementById("pledgeAction");
- const name=animals.find(x=>x.id===a.value)?.name||"зэрлэг амьтан";
- const msg="Би "+name+"-г хамгаалахын тулд "+act.value+"";
+ const ACC={bokhon:"Монгол бөхөнг",irves:"цоохор ирвэсийг",mazalai:"мазаалайг",havtgai:"хавтгайг",takhi:"тахийг",hulan:"хуланг",tul:"тул загасыг",argali:"аргалийг",buga:"халиун бугыг"};
+ const name=ACC[a.value]||"зэрлэг амьтныг";
+ const msg="Би "+name+" хамгаалахын тулд "+act.value+"";
  const box=document.getElementById("pledgePreview");box.textContent=msg+". 🌿";box.classList.add("visible");
 });
 document.getElementById("pledgeAnimal").innerHTML=animals.map(a=>'<option value="'+a.id+'">'+a.name+'</option>').join("");
