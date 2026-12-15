@@ -50,7 +50,7 @@ function tryMatch(){
  busy=true;
  if(left===right){
   matched.add(left);[l,r].forEach(b=>{b.classList.add("correct");b.classList.remove("selected");b.disabled=true;});
-  matchStatus.textContent=matched.size===TOTAL?"🎉 Бүх хосыг зөв оллоо! Байгалийн сайн найз байна!":"✅ Зөв! "+matched.size+" / "+TOTAL;
+  matchStatus.textContent=matched.size===TOTAL?"Бүх хосыг зөв оллоо! Байгалийн сайн найз байна!":"Зөв! "+matched.size+" / "+TOTAL;
   left=right=null;busy=false;
  }else{
   l.classList.add("mistake");r.classList.add("mistake");
@@ -100,7 +100,7 @@ document.getElementById("pledgeForm").addEventListener("submit",e=>{
  const ACC={bokhon:"Монгол бөхөнг",irves:"цоохор ирвэсийг",mazalai:"мазаалайг",havtgai:"хавтгайг",takhi:"тахийг",hulan:"хуланг",tul:"тул загасыг",argali:"аргалийг",buga:"халиун бугыг"};
  const name=ACC[a.value]||"зэрлэг амьтныг";
  const msg="Би "+name+" хамгаалахын тулд "+act.value+"";
- const box=document.getElementById("pledgePreview");box.textContent=msg+". 🌿";box.classList.add("visible");
+ const box=document.getElementById("pledgePreview");box.textContent=msg+".";box.classList.add("visible");
 });
 document.getElementById("pledgeAnimal").innerHTML=animals.map(a=>'<option value="'+a.id+'">'+a.name+'</option>').join("");
 })();

@@ -40,13 +40,13 @@ if(grid){
   const f=facts[b.dataset.animal];const body=document.getElementById("detailBody");
   if(!f||!body||body.querySelector(".verified"))return;
   const box=document.createElement("div");box.className="verified";
-  box.innerHTML=`<h4>🔎 Баталгаатай мэдээлэл</h4><dl><div><dt>Хамгаалалтын байдал</dt><dd>${esc(f.status)}</dd></div><div><dt>Тоо ба түүх</dt><dd>${esc(f.count)}</dd></div></dl><p class="verified-src">Эх сурвалж ${f.src.map(s=>`<a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])} ↗</a>`).join(" ")}</p><p class="verified-date">Шалгасан огноо ${CHECKED}. Монгол Улс 2026 онд Улаан жагсаалтаа шинэчилсэн тул шинэ ангиллыг олдмогц нэмнэ.</p>`;
+  box.innerHTML=`<h4>Баталгаатай мэдээлэл</h4><dl><div><dt>Хамгаалалтын байдал</dt><dd>${esc(f.status)}</dd></div><div><dt>Тоо ба түүх</dt><dd>${esc(f.count)}</dd></div></dl><p class="verified-src">Эх сурвалж ${f.src.map(s=>`<a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a>`).join(" ")}</p><p class="verified-date">Шалгасан огноо ${CHECKED}. Монгол Улс 2026 онд Улаан жагсаалтаа шинэчилсэн тул шинэ ангиллыг олдмогц нэмнэ.</p>`;
   const acts=body.querySelector(".detail-actions");
   if(acts)body.insertBefore(box,acts);else body.appendChild(box);
   const id=b.dataset.animal;
   if(REELS.includes(id)&&!body.querySelector(".animal-reel")){
    const v=document.createElement("div");v.className="animal-reel";
-   v.innerHTML=`<h4>🎬 Бичлэг</h4><video controls playsinline preload="none" poster="assets/video/${id}.jpg" width="720" height="1280"><source src="assets/video/${id}.mp4" type="video/mp4"></video>`;
+   v.innerHTML=`<h4>Бичлэг</h4><video controls playsinline preload="none" poster="assets/video/${id}.jpg" width="720" height="1280"><source src="assets/video/${id}.mp4" type="video/mp4"></video>`;
    body.insertBefore(v,box);
   }
  });
