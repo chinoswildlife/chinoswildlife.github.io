@@ -96,3 +96,73 @@ html{background:#fbfaf5 url(doodle/grid.svg) 0 0/156px 156px repeat}
 body{background:transparent!important}
 main>section#animals,main>section.comic-feature,main>section.video-feature,main>section.play,main>section.promise{background:transparent!important}
 @media print{html{background:#fff}}
+
+/* Толгойн хэрэгслүүд: хэл, горим, нэвтрэх */
+header .inner,header .bar{gap:16px}
+.site-tools{display:flex;align-items:center;gap:8px;margin-left:12px;flex-shrink:0}
+.t-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:38px;min-width:38px;padding:0 12px;border-radius:999px;border:1px solid #cfdccd;background:#fff;color:#173b33;font:700 13px/1 "Rubik",system-ui,sans-serif;cursor:pointer}
+.t-btn:hover{border-color:#1c4b3f}
+.t-btn:focus-visible{outline:3px solid #9bc46a;outline-offset:2px}
+.t-login span{max-width:120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:600px){.site-tools{gap:6px;margin-left:6px}.t-btn{height:34px;min-width:34px;padding:0 9px;font-size:12px}.t-login span{display:none}.t-login{padding:0}}
+
+/* Хөлийн холбогдох хэсэг */
+footer .contact{display:flex;flex-direction:column;gap:6px;font-size:14px}
+footer .contact strong{font-size:15px}
+footer .contact a{color:#dbe9a6;text-decoration:underline;text-underline-offset:3px;word-break:break-all}
+
+/* Нэвтрэх цонх */
+.login-dialog{max-width:440px}
+.login-form{display:grid;gap:12px}
+.login-form input{height:46px;border-radius:12px;border:1px solid #cfdccd;padding:0 14px;font:500 16px "Rubik",system-ui,sans-serif;background:#fff;color:#173b33}
+.login-note{margin:0;font-size:13px;color:#5d7466;line-height:1.5}
+.profile .hello{font-size:22px;font-weight:700;margin:0 0 14px}
+.profile h3{font-size:16px;margin:0 0 10px}
+.profile dl{display:grid;gap:4px;margin:0 0 18px;background:#fff;border:1px solid #e4e1d6;border-radius:14px;padding:14px 16px}
+.profile dt{font-size:12px;color:#8a6a43;font-weight:700;margin-top:8px}
+.profile dt:first-child{margin-top:0}
+.profile dd{margin:0;font-size:15px}
+
+/* ---------- Харанхуй горим ---------- */
+html[data-theme=dark]{color-scheme:dark;background:#0f1d19 url(doodle/grid-dark.svg) 0 0/156px 156px repeat}
+html[data-theme=dark] body{color:#e3ece4}
+html[data-theme=dark] header{background:rgba(15,29,25,.94)!important;border-color:#24392f!important}
+html[data-theme=dark] header .brand strong,html[data-theme=dark] header .logo,html[data-theme=dark] .nav a,html[data-theme=dark] header .back{color:#e3ece4!important}
+html[data-theme=dark] .brand span,html[data-theme=dark] .logo span{color:#9fb7a8!important}
+html[data-theme=dark] .nav a:hover{color:#dbe9a6!important}
+html[data-theme=dark] .nav .outline{background:#dbe9a6!important;color:#10261f!important;border-color:#dbe9a6!important}
+html[data-theme=dark] .t-btn{background:#18302a;border-color:#2e4a40;color:#e3ece4}
+html[data-theme=dark] main h1,html[data-theme=dark] main h2,html[data-theme=dark] main h3,html[data-theme=dark] main h4,html[data-theme=dark] .dialog h3,html[data-theme=dark] .dialog h4,html[data-theme=dark] .play-card h3{color:#eef5ec!important}
+html[data-theme=dark] .hero h1,html[data-theme=dark] .hero h2{color:#f8f8ed!important}
+html[data-theme=dark] .section-title p,html[data-theme=dark] .animal-copy p,html[data-theme=dark] .play-card p,html[data-theme=dark] main p,html[data-theme=dark] .latin{color:#a9bdb0}
+html[data-theme=dark] .hero p{color:#d9e6da}
+html[data-theme=dark] .animal-copy small,html[data-theme=dark] .detail-tag,html[data-theme=dark] .profile dt{color:#e3b483!important}
+html[data-theme=dark] :is(.animal-card,.play-card,.promise li,.family-list li,.help-card,.pledge-entry,.comic-peek,.zone-chip:not(.on),.comic-pdf,.fact,.verified,.choice,.match-choice,.profile dl,.book,.story,.ctrl,.thumb,.page,.transcript,.t-btn){background:#17302a!important;border-color:#2b463c!important;color:#e3ece4!important}
+html[data-theme=dark] :is(.help-card,.promise li,.family-list li,.fact,.verified,.story,.transcript) :is(p,span,small,dd,dt,div){color:inherit}
+html[data-theme=dark] :is(.promise li,.family-list li,.help-card) :is(p,span:not(.tick),small){color:#a9bdb0!important}
+html[data-theme=dark] .learn-btn{color:#dbe9a6!important;border-color:#2b463c!important}
+html[data-theme=dark] .zone-chip small{background:#24413a!important;color:#cfe0cf!important}
+html[data-theme=dark] .zone-chip.on{background:#dbe9a6!important;color:#10261f!important;border-color:#dbe9a6!important}
+html[data-theme=dark] .btn-dark{background:#3a7a63!important;color:#fff!important}
+html[data-theme=dark] .dialog{background:#13261f!important;color:#e3ece4!important}
+html[data-theme=dark] .dialog-head{background:#0e3a2f!important}
+html[data-theme=dark] .detail-picture{background:#1d3a32!important}
+html[data-theme=dark] .choice.good{background:#21503f!important;border-color:#5ea37f!important}
+html[data-theme=dark] .choice.bad{background:#4a2723!important;border-color:#b76b5f!important}
+html[data-theme=dark] .match-choice.correct{background:#21503f!important}
+html[data-theme=dark] .match-choice.selected{border-color:#dbe9a6!important}
+html[data-theme=dark] .match-status,html[data-theme=dark] .rbar,html[data-theme=dark] .progress,html[data-theme=dark] .stage{background:#1a342d!important;color:#e3ece4!important}
+html[data-theme=dark] .rnote{background:#2c2719!important;color:#e9d9b0!important}
+html[data-theme=dark] :is(select,input:not([type=range]):not([type=color]),textarea){background:#17302a!important;color:#e3ece4!important;border-color:#2e4a40!important}
+html[data-theme=dark] .verified a,html[data-theme=dark] main a:not(.btn):not(.comic-peek){color:#dbe9a6}
+html[data-theme=dark] .login-note{color:#a9bdb0}
+html[data-theme=dark] footer{background:#0a1512!important}
+html[data-theme=dark] .comic-peek img,html[data-theme=dark] .page img{filter:brightness(.92)}
+html[data-theme=dark] :is(.promise li,.family-list li,.help-card) strong{color:#eef5ec!important}
+html[data-theme=dark] .shell{background:#13261f!important;border-color:#2b463c!important}
+html[data-theme=dark] .shell :is(span,small):not(.chapter){color:#e3ece4}
+html[data-theme=dark] .ctrl:disabled{opacity:.45}
+html[data-theme=dark] :is(.animal-card,.play-card,.btn,.zone-chip,.pledge-entry){box-shadow:0 5px 0 #0a1512!important}
+html[data-theme=dark] .rbar span,html[data-theme=dark] #counter{color:#e3ece4!important}
+@media(max-width:600px){header .nav{display:none!important}.site-tools{margin-left:auto}}
+@media(max-width:360px){.brand span,.logo span{display:none!important}}

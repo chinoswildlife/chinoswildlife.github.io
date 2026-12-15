@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="mn">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><script src="assets/site.js?v=20261216"></script><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#123c35"><meta name="description" content="ЧИНОС. Ховордсон амьтдын талаарх мэдлэгийг түгээн дэлгэрүүлэх. Монголын есөн зэрлэг амьтныг таниулах, 126 хуудас комикстой хүүхдэд зориулсан цахим аялал.">
 <title>ЧИНОС. Ховордсон амьтдын талаарх мэдлэгийг түгээн дэлгэрүүлэх</title>
 <style>
@@ -39,7 +39,7 @@ footer{background:#182c25;color:#d8e7da;padding:47px 0}.foot{display:flex;justif
 <meta property="og:image:alt" content="ЧИНОС сайтын нүүр. Цоохор ирвэс, бөхөн, мазаалайн хүүхэлдэйн зураг">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="light">
-<link rel="stylesheet" href="assets/tidy.css?v=20261216j">
+<link rel="stylesheet" href="assets/tidy.css?v=20261216m">
 </head>
 <body>
 <header><div class="container inner"><a class="brand" href="#home" aria-label="ЧИНОС нүүр хуудас"><strong>ЧИНОС</strong><span>Танья, зуръя, хамгаалъя</span></a><nav class="nav" aria-label="Үндсэн цэс"><a href="#animals">Амьтдыг танья</a><a href="comics.html">Комикс</a><a href="#video">Бичлэг</a><a href="#activities">Тоглоом</a><a class="outline" href="#promise">Хамгаалъя</a></nav></div></header>
@@ -81,7 +81,7 @@ footer{background:#182c25;color:#d8e7da;padding:47px 0}.foot{display:flex;justif
 </div></section>
 
 </main>
-<footer><div class="container foot"><div><strong>ЧИНОС</strong><div>Ховордсон амьтдын талаарх мэдлэгийг түгээн дэлгэрүүлье.</div></div><small>Монголын зэрлэг амьтдын талаар мэдлэг түгээх боловсролын санаачилга. Энэхүү сайтын зургууд нь цахим номын хиймэл оюуны тусламжтай бүтээсэн хар зургийн хувилбар; бодит гэрэл зураг биш. Мэдээлэл нь 2026.11.03-ны туршилтын хэвлэлд тулгуурласан бөгөөд мэргэжлийн биологийн хяналт хүлээгдэж байна. Амьтан бүрийн дэлгэрэнгүй цонхонд хамгаалалтын статус, тоо, эх сурвалжийн холбоосыг 2026 оны 12 сард нэмсэн.</small></div></footer>
+<footer><div class="container foot"><div><strong>ЧИНОС</strong><div>Ховордсон амьтдын талаарх мэдлэгийг түгээн дэлгэрүүлье.</div></div><div class="contact"><strong>Холбогдох</strong><a href="mailto:uuriintsolmonjarantai@gmail.com">uuriintsolmonjarantai@gmail.com</a></div></div></footer>
 <dialog class="dialog" id="animalDialog" aria-labelledby="detailName"><div class="dialog-head"><h2 id="detailName">Амьтан</h2><button class="close" data-close="animalDialog" aria-label="Хаах">×</button></div><div class="dialog-body" id="detailBody"></div></dialog>
 <dialog class="dialog" id="quizDialog" aria-labelledby="quizDialogTitle"><div class="dialog-head"><h2 id="quizDialogTitle">Мэдлэгийн сорил</h2><button class="close" data-close="quizDialog" aria-label="Хаах">×</button></div><div class="dialog-body" id="quizBody"></div></dialog>
 <dialog class="dialog" id="paintDialog" aria-labelledby="paintDialogTitle"><div class="dialog-head"><h2 id="paintDialogTitle">Амьтдаа будъя</h2><button class="close" data-close="paintDialog" aria-label="Хаах">×</button></div><div class="dialog-body"><label for="paintAnimal"><strong>Будах амьтнаа сонго</strong></label><div class="paint-tools"><select id="paintAnimal"></select><div class="colors" style="display:flex;gap:8px;flex-wrap:wrap" id="paintColors" role="group" aria-label="Өнгө сонгох"></div><label style="font-size:12px">Бийрийн хэмжээ <input id="brushSize" type="range" min="8" max="70" value="32"></label></div><canvas class="paint-board" id="paintCanvas" width="1200" height="800" aria-label="Амьтны зураг будах талбар"></canvas><p class="paint-help">Өнгө сонгоод зураг дээр хулгана эсвэл хуруугаараа буд. Хар зураас нь хэвээр үлдэнэ.</p><div class="paint-actions"><button class="btn btn-dark" id="resetPaint">Дахин эхлэх</button><button class="btn btn-primary" id="savePaint">Зургаа хадгалах</button></div></div></dialog>
