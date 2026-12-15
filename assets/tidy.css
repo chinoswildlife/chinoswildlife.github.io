@@ -90,3 +90,13 @@ h1{font-weight:800!important;letter-spacing:-.02em!important}
 h2,h3,h4{font-weight:700!important;letter-spacing:-.01em!important}
 .animal-copy small,.detail-tag,.zone-badge,.new-badge,.btn,button{letter-spacing:0!important}
 b,strong{font-weight:700}
+
+/* Дэвтрийн дөрвөлжин цаас, булангуудад гараар зурсан зүрх, од */
+html{background-color:#fbfaf5;background-image:linear-gradient(#dfe9e0 1px,transparent 1px),linear-gradient(90deg,#dfe9e0 1px,transparent 1px);background-size:26px 26px;background-position:-1px -1px}
+body{background:transparent!important}
+main>section#animals,main>section.comic-feature,main>section.video-feature,main>section.play,main>section.promise{background:transparent!important}
+body::before{content:"";position:fixed;inset:64px 0 0 0;pointer-events:none;z-index:-1;background:url(doodle/tl.svg) left top/280px no-repeat,url(doodle/tr.svg) right top/280px no-repeat,url(doodle/bl.svg) left bottom/280px no-repeat,url(doodle/br.svg) right bottom/280px no-repeat}
+@media(max-width:1600px){body::before{background-size:230px,230px,230px,230px}}
+@media(max-width:1300px){body::before{background-size:190px,190px,190px,190px}}
+@media(max-width:760px){body::before{background-size:96px,96px,96px,96px;opacity:.55}}
+@media print{html{background:#fff}body::before{display:none}}
