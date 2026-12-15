@@ -15,3 +15,65 @@ body{font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif}
 .animal-copy small::first-letter{text-transform:uppercase}
 .verified dt,.quiz-progress{text-transform:none;letter-spacing:0}
 .play-card .play-art{display:block;width:120px;height:90px;object-fit:cover;border-radius:14px;margin-bottom:16px;background:#fff}
+
+/* Нэг хэмнэл. Нэг дэвсгэр, нэг картын загвар, ижил зай */
+:root{--page:#faf8f2;--card-line:#e4e1d6;--card-r:18px;--sec:96px}
+body{background:var(--page)}
+main>section#animals,main>section.comic-feature,main>section.video-feature,main>section.play,main>section.promise{background:var(--page)!important;color:var(--ink,#203e34);padding:var(--sec) 0;border-top:1px solid var(--card-line)}
+main>section#animals{border-top:0}
+.play:before,.play:after{display:none!important}
+.comic-feature{padding:var(--sec) 0}
+
+/* Гарчиг ба тайлбар нэг дор */
+.section-title{display:block!important;margin-bottom:32px}
+.section-title h2{margin:0 0 12px}
+.section-title p{margin:0;max-width:56ch;text-align:left;color:#5d7466;font-size:16px;line-height:1.7}
+.play .section-title h2{color:#153e34}
+.play .section-title p{color:#5d7466}
+
+/* Карт бүр ижил */
+.play-card,.play-card:nth-child(n),.promise li,.family-list li,.help-card,.pledge-entry{background:#fff!important;border:1px solid var(--card-line)!important;border-radius:var(--card-r)!important;box-shadow:none!important;color:#203e34}
+.play-layout{gap:16px}
+.play-card{min-height:0!important;padding:26px!important}
+.play-card h3{color:#153e34;font-size:24px;margin:0 0 8px}
+.play-card p{color:#5d7466;margin:0 0 20px}
+.play-card .btn{margin-top:auto}
+.play-card .play-art{width:96px;height:72px;border-radius:12px;margin-bottom:18px}
+.promise ul,.family-list{gap:12px}
+.promise li,.family-list li{padding:18px 20px!important;font-size:15px}
+.family-list li strong,.promise li strong{display:block;margin-bottom:2px}
+.help-grid{gap:12px}
+.help-title{margin-top:64px}
+
+/* Амлалт */
+.pledge-info{border-radius:var(--card-r)}
+.pledge-info strong{color:#fff!important}
+
+/* Комиксын зураг тэгш */
+.comic-peek{transform:none!important;border-radius:var(--card-r);box-shadow:none;border:1px solid var(--card-line)}
+.comic-peek:hover{transform:none!important}
+
+/* Дэлгэрэнгүй цонхны шошго */
+.detail-tag{text-transform:lowercase;letter-spacing:0;font-size:13px;font-weight:700}
+.detail-tag::first-letter{text-transform:uppercase}
+.detail-tag em{text-transform:none}
+.animal-reel video{margin:0}
+
+@media(max-width:760px){:root{--sec:64px}.section-title{margin-bottom:24px}.play-card{padding:20px!important}}
+
+/* Картын аль ч хэсэг дээр дарахад дэлгэрэнгүй нээгдэнэ */
+.animal-card{position:relative;cursor:pointer}
+.animal-card .learn-btn::after{content:"";position:absolute;inset:0;border-radius:inherit}
+.animal-card .learn-btn:focus-visible{outline:3px solid #9bc46a;outline-offset:3px}
+
+/* Утсан дээр амьтдыг хоёр баганаар, товч */
+@media(max-width:760px){
+ .animal-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+ .animal-copy{padding:12px 12px 14px!important}
+ .animal-copy small{font-size:11px;min-height:0}
+ .animal-copy h3{font-size:19px!important;margin:2px 0 0}
+ .animal-copy .latin,.animal-copy p{display:none}
+ .animal-copy .learn-btn{margin-top:8px;padding:0;border:0;background:none;font-size:12px}
+ .animal-card .zone-badge,.animal-card .new-badge{font-size:10px;padding:3px 8px}
+ .help-card p{font-size:12px}
+}
