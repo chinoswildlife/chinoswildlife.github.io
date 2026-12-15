@@ -29,6 +29,7 @@ const help={
  buga:"Ойд гал түлэхгүй, бугын эвэр худалдаж авахгүй."
 };
 
+const REELS=["mazalai","hulan","havtgai","bokhon","irves","takhi","tul","argali","buga"];
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
 /* 1. Амьтны цонхонд баталгаатай мэдээлэл нэмэх */
@@ -42,6 +43,12 @@ if(grid){
   box.innerHTML=`<h4>🔎 Баталгаатай мэдээлэл</h4><dl><div><dt>Хамгаалалтын байдал</dt><dd>${esc(f.status)}</dd></div><div><dt>Тоо ба түүх</dt><dd>${esc(f.count)}</dd></div></dl><p class="verified-src">Эх сурвалж ${f.src.map(s=>`<a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])} ↗</a>`).join(" ")}</p><p class="verified-date">Шалгасан огноо ${CHECKED}. Монгол Улс 2026 онд Улаан жагсаалтаа шинэчилсэн тул шинэ ангиллыг олдмогц нэмнэ.</p>`;
   const acts=body.querySelector(".detail-actions");
   if(acts)body.insertBefore(box,acts);else body.appendChild(box);
+  const id=b.dataset.animal;
+  if(REELS.includes(id)&&!body.querySelector(".animal-reel")){
+   const v=document.createElement("div");v.className="animal-reel";
+   v.innerHTML=`<h4>🎬 Бичлэг</h4><video controls playsinline preload="none" poster="assets/video/${id}.jpg" width="720" height="1280"><source src="assets/video/${id}.mp4" type="video/mp4"></video>`;
+   body.insertBefore(v,box);
+  }
  });
 }
 
@@ -62,11 +69,26 @@ function renderVideo(){
  const sec=document.getElementById("video"),frame=document.getElementById("videoFrame");
  if(!sec||!frame)return;
  const id=ytId(sec.dataset.youtube);
- if(!id)return;
+ if(!id){renderReels(frame);return;}
  frame.innerHTML=`<button class="video-play" type="button" aria-label="ЧИНОС видеог тоглуулах"><img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" width="480" height="360"><span class="video-play-btn" aria-hidden="true">▶</span><span class="video-play-text">Видеог тоглуулах</span></button><p class="video-note">Видео YouTube дээрээс тоглоно.</p>`;
  frame.querySelector(".video-play").addEventListener("click",()=>{
   frame.innerHTML=`<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" title="ЧИНОС. Есөн амьтан, гурван минутын аялал" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>`;
  },{once:true});
+}
+
+/* 4. Амьтан бүрийн богино бичлэг. Сайтын танилцуулгаар эхэлнэ */
+function renderReels(frame){
+ const list=[["site","ЧИНОС"]].concat(REELS.map(id=>[id,(typeof animals!=="undefined"&&(animals.find(a=>a.id===id)||{}).name)||id]));
+ frame.classList.add("reels");
+ frame.innerHTML=`<div class="reel-stage"><video id="reelPlayer" controls playsinline preload="none" poster="assets/video/site.jpg" width="720" height="1280"><source src="assets/video/site.mp4" type="video/mp4"></video></div><div class="reel-list" role="list">${list.map(([id,name],i)=>`<button type="button" class="reel-chip${i===0?" on":""}" data-reel="${id}" aria-pressed="${i===0}"><img src="assets/video/${id}.jpg" alt="" loading="lazy" width="540" height="960"><span>${esc(name)}</span></button>`).join("")}</div>`;
+ const player=frame.querySelector("#reelPlayer");
+ frame.querySelector(".reel-list").addEventListener("click",e=>{
+  const c=e.target.closest("[data-reel]");if(!c)return;
+  frame.querySelectorAll(".reel-chip").forEach(x=>{x.classList.toggle("on",x===c);x.setAttribute("aria-pressed",String(x===c))});
+  const id=c.dataset.reel;
+  player.poster=`assets/video/${id}.jpg`;player.src=`assets/video/${id}.mp4`;
+  player.play().catch(()=>{});
+ });
 }
 window.chinosRenderVideo=renderVideo;
 renderVideo();

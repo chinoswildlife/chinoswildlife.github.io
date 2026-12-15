@@ -68,3 +68,23 @@
  .video-soon{aspect-ratio:auto;min-height:250px}
  .video-soon strong{font-size:19px}
 }
+
+/* Амьтан бүрийн бичлэг */
+.video-frame.reels{display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:14px;align-items:start}
+.reel-stage{border-radius:14px;overflow:hidden;background:#000;aspect-ratio:9/16}
+.reel-stage video{width:100%;height:100%;object-fit:cover;display:block}
+.reel-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-height:534px;overflow-y:auto;padding-right:2px}
+.reel-chip{display:flex;align-items:center;gap:9px;border:2px solid transparent;background:#ffffff14;color:#fff;border-radius:12px;padding:6px;text-align:left;font-weight:800;font-size:13px;cursor:pointer}
+.reel-chip img{width:38px;height:68px;object-fit:cover;border-radius:7px;flex:none}
+.reel-chip:hover{background:#ffffff26}
+.reel-chip.on{border-color:var(--lime);background:#ffffff2e}
+.animal-reel{margin:18px 0}
+.animal-reel h4{margin:0 0 8px}
+.animal-reel video{display:block;width:min(100%,280px);aspect-ratio:9/16;height:auto;border-radius:14px;background:#000}
+@media(max-width:760px){
+ .video-frame.reels{grid-template-columns:1fr}
+ .reel-stage{max-width:320px;margin:0 auto;width:100%}
+ .reel-list{display:flex;overflow-x:auto;max-height:none;padding-bottom:4px}
+ .reel-chip{flex:0 0 auto;flex-direction:column;width:76px;font-size:11px;text-align:center;gap:4px}
+ .reel-chip img{width:56px;height:100px}
+}
