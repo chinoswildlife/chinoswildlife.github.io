@@ -86,8 +86,9 @@ function renderReels(frame){
   const c=e.target.closest("[data-reel]");if(!c)return;
   frame.querySelectorAll(".reel-chip").forEach(x=>{x.classList.toggle("on",x===c);x.setAttribute("aria-pressed",String(x===c))});
   const id=c.dataset.reel;
-  player.poster=`assets/video/${id}.jpg`;player.src=`assets/video/${id}.mp4`;
-  player.play().catch(()=>{});
+  player.pause();player.poster=`assets/video/${id}.jpg`;
+  const src=player.querySelector("source");if(src){src.src=`assets/video/${id}.mp4`;}else{player.src=`assets/video/${id}.mp4`;}
+  player.load();player.play().catch(()=>{});
  });
 }
 window.chinosRenderVideo=renderVideo;

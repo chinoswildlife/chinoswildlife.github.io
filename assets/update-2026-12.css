@@ -81,6 +81,9 @@
 .animal-reel{margin:18px 0}
 .animal-reel h4{margin:0 0 8px}
 .animal-reel video{display:block;width:min(100%,280px);aspect-ratio:9/16;height:auto;border-radius:14px;background:#000}
+@media(max-width:1100px){
+ .reel-list{grid-template-columns:1fr}
+}
 @media(max-width:760px){
  .video-frame.reels{grid-template-columns:1fr}
  .reel-stage{max-width:320px;margin:0 auto;width:100%}

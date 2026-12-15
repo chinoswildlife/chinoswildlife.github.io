@@ -23,8 +23,8 @@ footer{background:#182c25;color:#d8e7da;padding:47px 0}.foot{display:flex;justif
 </style>
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="stylesheet" href="assets/chinos-v2.css">
-<link rel="stylesheet" href="assets/adventure.css">
-<link rel="stylesheet" href="assets/update-2026-12.css">
+<link rel="stylesheet" href="assets/adventure.css?v=20261215">
+<link rel="stylesheet" href="assets/update-2026-12.css?v=20261215">
 <link rel="preload" as="image" href="assets/cute-irves.svg">
 <link rel="canonical" href="https://chinoswildlife.github.io/">
 <meta property="og:type" content="website">
@@ -139,4 +139,4 @@ canvas.addEventListener('pointerdown',e=>{e.preventDefault();canvas.setPointerCa
 canvas.addEventListener('pointermove',e=>{if(!painting)return;strokes[strokes.length-1].pts.push(pos(e));render()});
 ['pointerup','pointercancel','lostpointercapture'].forEach(t=>canvas.addEventListener(t,()=>painting=false));
 paintSelect.onchange=loadPaintImage;document.getElementById('openPaint').onclick=()=>{loadPaintImage();show('paintDialog')};document.getElementById('resetPaint').onclick=()=>{strokes=[];render()};document.getElementById('savePaint').onclick=()=>{let link=document.createElement('a');link.download='CHINOS-'+paintSelect.value+'.png';link.href=canvas.toDataURL('image/png');link.click()};
-</script><script src="assets/adventure.js" defer></script><script src="assets/update-2026-12.js" defer></script></body></html>
+</script><script src="assets/adventure.js?v=20261215" defer></script><script src="assets/update-2026-12.js?v=20261215" defer></script></body></html>
