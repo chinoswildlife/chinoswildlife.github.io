@@ -90,10 +90,35 @@ buga:{
 };
 const L={title:["Жинхэнэ зураг","Real photos"],facts:["Хэмжээ, үр төл, тоо толгой","Size, young and numbers"],size:["Биеийн урт","Body length"],height:["Өндөр","Height"],weight:["Жин","Weight"],young:["Үр төл","Young"],count:["Хэдэн ширхэг үлдсэн бэ?","How many are there?"],by:["Зураг","Photo"],src:["Эх сурвалж","Sources"]};
 
+/* Чамтай зэрэгцүүлэх. Биеийн уртын дээд хэмжээ, см */
+const LEN={mazalai:280,hulan:244,havtgai:350,bokhon:150,irves:130,takhi:260,tul:200,argali:190,buga:270};
+let kid=140;try{const v=+localStorage.getItem("chinos-height");if(v>=90&&v<=190)kid=v}catch(e){}
+const isEN=()=>document.documentElement.lang==="en";
+function phrase(id){
+ const r=LEN[id]/kid,n=Math.round(r),e=isEN();
+ if(r<0.93)return e?"Shorter than you":"Чамаас богино";
+ if(r<=1.07)return e?"About as long as you are tall":"Чиний өндөртэй бараг адил урт";
+ if(n>=2&&Math.abs(r-n)<=0.15)return e?`About ${n} times as long as you are tall`:`Чамаас бараг ${n} дахин урт`;
+ const d=r.toFixed(1);return e?`${d} times as long as you are tall`:`Чамаас ${d} дахин урт`;
+}
+function compare(id){
+ const a=animals.find(x=>x.id===id),e=isEN(),nm=id==="mazalai"?(e?"Brown bear":"Хүрэн баавгай"):(window.chinosT?window.chinosT(a.name):a.name);
+ return `<div class="size-compare" data-id="${id}"><h4>${e?"Next to you":"Чамтай зэрэгцүүлбэл"}</h4><p class="cmp-say" aria-live="polite"></p><div class="cmp-row"><span>${esc(nm)}</span><i class="cmp-bar cmp-animal"></i><b>${LEN[id]} ${e?"cm":"см"}</b></div><div class="cmp-row"><span>${e?"You":"Чи"}</span><i class="cmp-bar cmp-kid"></i><b class="cmp-h"></b></div><label class="cmp-set"><span>${e?"How tall are you? Slide to your height":"Чи хэдэн см өндөр вэ? Гулсуулж тааруулаарай"}</span><input type="range" min="90" max="190" step="1" value="${kid}"></label><p class="info-note">${id==="mazalai"?(e?"This is the biggest brown bear. The Gobi bear is smaller.":"Энэ нь хамгийн том хүрэн баавгайн хэмжээ. Мазаалай үүнээс жижиг."):(e?"The biggest animal's body length is compared with your height.":"Хамгийн том амьтны биеийн уртыг чиний өндөртэй харьцуулсан.")}${id==="irves"?(e?" The tail is not included.":" Сүүлийг нь оруулаагүй."):""}</p></div>`;
+}
+function drawCompare(box){
+ const id=box.dataset.id,m=Math.max(LEN[id],kid);
+ box.querySelector(".cmp-say").textContent=phrase(id);
+ box.querySelector(".cmp-animal").style.setProperty("--w",v100(LEN[id]/m));
+ box.querySelector(".cmp-kid").style.setProperty("--w",v100(kid/m));
+ box.querySelector(".cmp-h").textContent=kid+(isEN()?" cm":" см");
+}
+const v100=x=>(x*100).toFixed(1)+"%";
+
 /* Англи орчуулгыг сайтын толинд нэмнэ */
 if(window.chinosAddEN){const d={};const put=a=>{if(Array.isArray(a)&&a.length===2)d[a[0]]=a[1]};
  Object.values(L).forEach(put);
  Object.values(INFO).forEach(o=>{["size","height","weight","young","count","note"].forEach(k=>put(o[k]));o.photos.forEach(p=>d[p.mn]=p.en);o.src.forEach(s=>{if(s[2])d[s[0]]=s[2]})});
+ Object.assign(d,{"Бидний тухай":"About us","Хөгжүүлэгч":"Developer","Үүрийнцолмон":"Uuriintsolmon","Томүжин алтернатив сургуулийн 12-р ангийн сурагч":"12th grade student at Tomujin Alternative School","Teen Khuraldai 2026 оны оролцогч":"Teen Khuraldai 2026 participant"});
  window.chinosAddEN(d);}
 
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -101,7 +126,7 @@ function html(id){
  const o=INFO[id];if(!o)return "";
  const pics=o.photos.map(p=>`<figure class="real-photo"><a href="${esc(p.page)}" target="_blank" rel="noopener"><img src="${esc(p.src)}" alt="${esc(p.mn)}" width="${p.w}" height="${p.h}" loading="lazy" decoding="async"></a><figcaption><span>${esc(p.mn)}</span><small><span>${L.by[0]}</span> <a href="${esc(p.page)}" target="_blank" rel="noopener">${esc(p.by)}, ${esc(p.lic)}</a></small></figcaption></figure>`).join("");
  const rows=["size","height","weight","young","count"].filter(k=>o[k]).map(k=>`<div class="info-${k}"><dt>${L[k][0]}</dt><dd>${esc(o[k][0])}</dd></div>`).join("");
- return `<section class="real-photos"><h4>${L.title[0]}</h4><div class="real-grid">${pics}</div></section><section class="animal-info"><h4>${L.facts[0]}</h4><dl>${rows}</dl>${o.note?`<p class="info-note">${esc(o.note[0])}</p>`:""}<p class="verified-src"><span>${L.src[0]}</span> ${o.src.map(s=>`<a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a>`).join(" ")}</p></section>`;
+ return `<section class="real-photos"><h4>${L.title[0]}</h4><div class="real-grid">${pics}</div></section><section class="animal-info"><h4>${L.facts[0]}</h4><dl>${rows}</dl>${compare(id)}${o.note?`<p class="info-note">${esc(o.note[0])}</p>`:""}<p class="verified-src"><span>${L.src[0]}</span> ${o.src.map(s=>`<a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a>`).join(" ")}</p></section>`;
 }
 const grid=document.getElementById("animalGrid");
 if(grid)grid.addEventListener("click",e=>{
@@ -109,6 +134,8 @@ if(grid)grid.addEventListener("click",e=>{
  const body=document.getElementById("detailBody");if(!body||body.querySelector(".real-photos"))return;
  const at=body.querySelector(".detail-cols");
  if(at)at.insertAdjacentHTML("beforebegin",html(b.dataset.animal));
+ const box=body.querySelector(".size-compare");
+ if(box){drawCompare(box);box.querySelector("input").addEventListener("input",ev=>{kid=+ev.target.value;try{localStorage.setItem("chinos-height",kid)}catch(e){}drawCompare(box)})}
  /* Зураг ачаалагдаагүй бол хоосон хүрээ үлдээхгүй */
  body.querySelectorAll(".real-photo img").forEach(i=>i.addEventListener("error",()=>i.closest("figure").remove(),{once:true}));
  body.scrollTop=0;

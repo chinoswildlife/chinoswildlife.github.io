@@ -23,3 +23,31 @@ html[data-theme=dark] .animal-info dt{color:#d9b98c}
 html[data-theme=dark] .animal-info .verified-src{color:#e6ecdf}
 html[data-theme=dark] .animal-info a{color:#dbe9a6}
 @media (max-width:520px){.real-grid{grid-template-columns:1fr}.animal-info dl{grid-template-columns:1fr 1fr}}
+
+/* Чамтай зэрэгцүүлэх */
+.size-compare{margin-top:14px;padding:16px 18px;border-radius:14px;background:#eef4d6}
+.size-compare h4{margin:0 0 4px}
+.cmp-say{margin:0 0 12px;font-size:22px;font-weight:800;line-height:1.25;color:#17443a}
+.cmp-row{display:grid;grid-template-columns:112px 1fr 62px;gap:10px;align-items:center;margin:7px 0;font-size:14px;color:#1d3b31}
+.cmp-bar{display:block;height:20px;position:relative}
+.cmp-bar::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--w,0);border-radius:6px;background:#17443a;transition:width .2s}
+.cmp-kid::after{background:#d9853b}
+.cmp-row b{text-align:right;font-variant-numeric:tabular-nums}
+.cmp-set{display:block;margin-top:14px;font-size:14px;color:#1d3b31}
+.cmp-set input{display:block;width:100%;margin-top:8px;accent-color:#d9853b;height:28px}
+html[data-theme=dark] .size-compare{background:#22362f}
+html[data-theme=dark] :is(.cmp-say,.cmp-row,.cmp-set){color:#e6ecdf}
+html[data-theme=dark] .cmp-animal::after{background:#b9cf7a}
+@media (max-width:520px){.cmp-row{grid-template-columns:84px 1fr 56px;font-size:13px}}
+@media (prefers-reduced-motion:reduce){.cmp-bar::after{transition:none}}
+/* Бидний тухай */
+.about-us{padding:56px 0}
+.about-us h2{margin:0 0 20px}
+.about-card{max-width:560px;padding:22px 26px;border-radius:18px;background:#fff;border:2px solid #dfeeba}
+.about-card .role{margin:0;font-size:14px;color:#8a6233;font-weight:700}
+.about-card h3{margin:2px 0 10px;font-size:26px;color:var(--forest)}
+.about-card p{margin:4px 0;color:#3f5149;line-height:1.5}
+html[data-theme=dark] .about-card{background:#1b2c27;border-color:#34504a}
+html[data-theme=dark] .about-card h3{color:#e8efd8}
+html[data-theme=dark] .about-card p{color:#e6ecdf}
+html[data-theme=dark] .about-card .role{color:#d9b98c}
