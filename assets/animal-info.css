@@ -51,3 +51,9 @@ html[data-theme=dark] .about-card{background:#1b2c27;border-color:#34504a}
 html[data-theme=dark] .about-card h3{color:#e8efd8}
 html[data-theme=dark] .about-card p{color:#e6ecdf}
 html[data-theme=dark] .about-card .role{color:#d9b98c}
+.about-us{text-align:center}
+.about-us .about-card{margin:0 auto;padding:34px 28px 30px}
+.about-mark{display:grid;place-items:center;width:58px;height:58px;margin:0 auto 14px;border-radius:16px;background:#17443a;color:#e0edaa;font-size:26px}
+.about-us .about-card h3{font-size:32px;margin:4px 0 14px}
+.about-us .about-card .role{font-size:15px}
+.about-us .about-card p:not(.role){font-size:17px;text-wrap:balance}
