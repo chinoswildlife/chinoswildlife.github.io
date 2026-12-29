@@ -40,7 +40,7 @@ footer{background:#182c25;color:#d8e7da;padding:47px 0}.foot{display:flex;justif
 <meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="light">
 <link rel="stylesheet" href="assets/tidy.css?v=20261216m">
-<link rel="stylesheet" href="assets/animal-info.css?v=20261229e">
+<link rel="stylesheet" href="assets/animal-info.css?v=20261229g">
 </head>
 <body>
 <header><div class="container inner"><a class="brand" href="#home" aria-label="ЧИНОС нүүр хуудас"><strong>ЧИНОС</strong><span>Танья, зуръя, хамгаалъя</span></a><nav class="nav" aria-label="Үндсэн цэс"><a href="#animals">Амьтдыг танья</a><a href="comics.html">Комикс</a><a href="#video">Бичлэг</a><a href="#activities">Тоглоом</a><a class="outline" href="#promise">Хамгаалъя</a></nav></div></header>
@@ -142,4 +142,4 @@ canvas.addEventListener('pointerdown',e=>{e.preventDefault();canvas.setPointerCa
 canvas.addEventListener('pointermove',e=>{if(!painting)return;strokes[strokes.length-1].pts.push(pos(e));render()});
 ['pointerup','pointercancel','lostpointercapture'].forEach(t=>canvas.addEventListener(t,()=>painting=false));
 paintSelect.onchange=loadPaintImage;document.getElementById('openPaint').onclick=()=>{loadPaintImage();show('paintDialog')};document.getElementById('resetPaint').onclick=()=>{strokes=[];render()};document.getElementById('savePaint').onclick=()=>{let link=document.createElement('a');link.download='CHINOS-'+paintSelect.value+'.png';link.href=canvas.toDataURL('image/png');link.click()};
-</script><script src="assets/adventure.js?v=20261215" defer></script><script src="assets/update-2026-12.js?v=20261229" defer></script><script src="assets/animal-info.js?v=20261229e" defer></script></body></html>
+</script><script src="assets/adventure.js?v=20261215" defer></script><script src="assets/update-2026-12.js?v=20261229" defer></script><script src="assets/animal-info.js?v=20261229g" defer></script><script src="assets/crossword.js?v=20261229" defer></script></body></html>

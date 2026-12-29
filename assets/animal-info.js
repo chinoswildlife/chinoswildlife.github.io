@@ -36,7 +36,7 @@ havtgai:{
  src:[["Лондонгийн амьтан судлалын нийгэмлэг (ZSL)","https://www.zsl.org/what-we-do/projects/conservation-of-mongolias-wild-camels","Zoological Society of London (ZSL)"],["Сан Диегогийн амьтны хүрээлэн","https://ielc.libguides.com/sdzg/factsheets/extantcamels/summary","San Diego Zoo"],["Animal Diversity Web","https://animaldiversity.org/accounts/camelus_bactrianus/"]]},
 bokhon:{
  photos:[
-  wiki("7/77","Saiga_tatarica_ssp._mongolica.jpg",720,"Paulette E Struckman","CC BY 4.0","Монгол бөхөн","A Mongolian saiga"),
+  wiki("7/77","Saiga_tatarica_ssp._mongolica.jpg",720,"Paulette E Struckman","CC BY 4.0","Монгол бөхөн ойроос","A Mongolian saiga up close"),
   inat("725865701","jpg",395848334,1024,683,"Graham Whittaker","CC BY","Монгол бөхөн нутагтаа, Ховд аймгийн Чандмань сум","Mongolian saiga at home in Chandmani, Khovd"),
   wiki("5/57","Saiga_antelope_at_the_Stepnoi_Sanctuary.jpg",814,"Andrey Giljov","CC BY-SA 4.0","Эвэртэй эр бөхөн, Оросын Астрахань муж. Монгол бөхөнгийн ойрын төрөл","A horned male saiga in Astrakhan, Russia. A close relative of the Mongolian saiga")],
  size:["1–1.5 м","1–1.5 m"],height:["Мөрөөрөө 60–80 см","60–80 cm at the shoulder"],weight:["30–45 кг","30–45 kg"],
