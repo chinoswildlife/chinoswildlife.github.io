@@ -1,5 +1,5 @@
 /* Амьтны цонхны жинхэнэ зураг ба тоо баримт */
-.real-photos,.animal-info{margin:18px 0}
+#detailBody :is(.real-photos,.animal-info){margin:18px 0;padding:0;background:none}
 .real-photos h4,.animal-info h4{margin:0 0 10px;color:var(--forest)}
 .real-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
 .real-photo{margin:0;min-width:0}
