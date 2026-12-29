@@ -46,7 +46,7 @@ bokhon:{
 irves:{
  photos:[
   wiki("3/3c","Snow_leopard_(Panthera_uncia).JPG",720,"Ksuryawanshi","CC BY-SA 4.0","Агуйнаас шагайж буй зэрлэг ирвэс, Энэтхэгийн Спити хөндий","A wild snow leopard peeking out of a cave, Spiti Valley, India"),
-  wiki("2/2c","Panthera_uncia_-_Dariya.jpg",655,"Dariya","CC BY-SA 3.0","Цоохор ирвэс","A snow leopard"),
+  wiki("c/cc","Snow_leopard_in_Afghanistan.jpg",699,"USAID Afghanistan","Public domain","Зэрлэг ирвэс, Афганистаны Вахан","A wild snow leopard in Wakhan, Afghanistan"),
   wiki("1/1c","Snow_leopard_cub_(9654242595).jpg",640,"zoofanatic","CC BY 2.0","Ирвэсийн зулзага, Крефельдийн амьтны хүрээлэн","A snow leopard cub at Krefeld Zoo")],
  size:["1–1.3 м, сүүл нь 80–100 см","1–1.3 m, with a tail of 80–100 cm"],weight:["Ихэвчлэн 35–45 кг","Usually 35–45 kg"],
  young:["90–105 хоног хээл тээж, ихэвчлэн 2–3 зулзага гаргадаг. Зулзага долоо хоног орчмын дараа нүдээ нээдэг","Pregnancy lasts 90–105 days, usually with 2–3 cubs. Cubs open their eyes at about one week"],
