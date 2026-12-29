@@ -1,0 +1,25 @@
+/* Амьтны цонхны жинхэнэ зураг ба тоо баримт */
+.real-photos,.animal-info{margin:18px 0}
+.real-photos h4,.animal-info h4{margin:0 0 10px;color:var(--forest)}
+.real-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.real-photo{margin:0;min-width:0}
+.real-photo img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:12px;background:#e7ecdf}
+.real-photo figcaption{margin-top:6px;font-size:13px;line-height:1.4;color:#3f5149}
+.real-photo figcaption>span{display:block}
+.real-photo small{font-size:11.5px;color:var(--muted)}
+.real-photo small a{color:inherit;text-decoration:underline}
+.animal-info dl{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.animal-info dl>div{background:#fff;border:2px solid #dfeeba;border-radius:12px;padding:11px 14px}
+.animal-info .info-young,.animal-info .info-count{grid-column:1/-1}
+.animal-info dt{font-size:13px;color:#8a6233}
+.animal-info dd{margin:3px 0 0;font-size:16px;font-weight:700;line-height:1.4;color:#1d3b31}
+.animal-info .info-young dd{font-weight:500;font-size:15px}
+.info-note{font-size:12.5px;color:var(--muted);margin:10px 0 0}
+html[data-theme=dark] :is(.real-photos,.animal-info) h4{color:#e8efd8}
+html[data-theme=dark] .real-photo figcaption,html[data-theme=dark] .animal-info dd{color:#e6ecdf}
+html[data-theme=dark] .real-photo small,html[data-theme=dark] .info-note{color:#a9b8ac}
+html[data-theme=dark] .animal-info dl>div{background:#1b2c27;border-color:#34504a}
+html[data-theme=dark] .animal-info dt{color:#d9b98c}
+html[data-theme=dark] .animal-info .verified-src{color:#e6ecdf}
+html[data-theme=dark] .animal-info a{color:#dbe9a6}
+@media (max-width:520px){.real-grid{grid-template-columns:1fr}.animal-info dl{grid-template-columns:1fr 1fr}}

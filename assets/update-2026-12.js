@@ -5,7 +5,7 @@ const CHECKED="2026 оны 12 сар";
 
 /* Амьтан бүрийн хамгаалалтын статус, тоо, эх сурвалж (2026-12-11-нд шалгасан) */
 const facts={
- mazalai:{status:"Монголын Улаан жагсаалтад устах аюул нүүрлэсэн (CR)",count:"Ердөө 50 орчим үлдсэн (2021 оны ДНХ судалгаа)",src:[["Монголын Улаан жагсаалт","https://www.nationalredlist.org/node/45987"],["Ecosphere сэтгүүл, 2021","https://doaj.org/article/31969ccb5d524875a54aa73bead44171"]]},
+ mazalai:{status:"Монголын Улаан жагсаалтад устах аюул нүүрлэсэн (CR)",count:"Ердөө 50 орчим үлдсэн (2026 оны тооцоо)",src:[["Монголын Улаан жагсаалт","https://www.nationalredlist.org/node/45987"],["Олон улсын баавгай судлалын хурал, 2026","https://conference.bearbiology.org/workshops/os01-movement-dynamics-and-habitat-suitability-of-the-gobi-bear-ursus-arctos-gobiensis-in-mongolia/"],["Ecosphere сэтгүүл, 2021","https://doaj.org/article/31969ccb5d524875a54aa73bead44171"]]},
  hulan:{status:"IUCN ангиллаар ховордох дөхсөн (NT)",count:"Дэлхийн хамгийн олон хулан Монголын говьд амьдардаг",src:[["Төв Азийн хөхтөн амьтдын санаачилга (CMS)","https://cami.cms.int/es/node/29891"]]},
  havtgai:{status:"Ангилал нь эх сурвалжуудад өөр өөр байгаа тул бид зөвхөн тоог нь бичлээ",count:"Дэлхийд мянга хүрэхгүй хавтгай үлджээ",src:[["Лондонгийн амьтан судлалын нийгэмлэг (ZSL)","https://www.zsl.org/what-we-do/projects/conservation-of-mongolias-wild-camels"],["Кентийн их сургуулийн судалгаа","https://kar.kent.ac.uk/id/document/3487250"]]},
  bokhon:{status:"Монгол бөхөн ховордсон дэд зүйл",count:"2003 онд ердөө 750 байсан бол 2024 онд 23 215 болж өссөн",src:[["Бөхөн хамгаалах холбоо, 2025","https://saiga-conservation.org/2025/01/23/mongolian-saiga-population-reaches-23215/"]]},
